@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Jazyková dvojice: tento soubor a jeho anglický protějšek. Úpravu obsahu proveď v obou jazycích a spusť python3 scripts/check-i18n.py -->
 <html lang="cs">
 <head>
   <meta charset="utf-8">
@@ -11,6 +12,8 @@
   <meta name="geo.placename" content="Praha">
   <link rel="canonical" href="https://www.dilnamiru.cz/">
   <link rel="alternate" hreflang="cs" href="https://www.dilnamiru.cz/">
+  <link rel="alternate" hreflang="en" href="https://www.dilnamiru.cz/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.dilnamiru.cz/">
   <link rel="alternate" type="text/plain" title="llms.txt" href="https://www.dilnamiru.cz/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Díl na míru">
@@ -18,6 +21,7 @@
   <meta property="og:description" content="Rozbitý plastový díl? Zaměřím, vymodeluji, vytisknu a případně namontuji náhradu. Praha a okolí, zaslání po celé ČR.">
   <meta property="og:url" content="https://www.dilnamiru.cz/">
   <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:image" content="https://www.dilnamiru.cz/images/vytisknuty-dil.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="3D tisk náhradních dílů na míru | Praha – Díl na míru">
@@ -210,6 +214,10 @@
       <a href="/realizace/">Realizace</a>
       <a href="#cenik">Ceník</a>
       <a href="#kontakt" class="btn btn-small">Kontakt</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Jazyk / Language">
+      <a href="/" hreflang="cs" lang="cs" aria-label="Čeština" aria-current="page">CS</a>
+      <a href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
     </nav>
   </div>
 </header>
@@ -533,5 +541,6 @@
   </symbol>
 </svg>
 
+<script src="/lang.js"></script>
 </body>
 </html>
