@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="cs">
+<!-- Language pair: this error page shows both languages. Update both panels and run python3 scripts/check-i18n.py -->
+<html lang="cs" data-title-cs="Stránka nenalezena | Díl na míru" data-title-en="Page not found | Díl na míru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,46 +10,79 @@
   <meta name="theme-color" content="#1f2a37">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
+  <noscript><style>[data-lang-panel]{display:block !important}.nav[data-lang-panel]{display:flex !important}</style></noscript>
 </head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a href="/" class="brand" aria-label="Díl na míru – úvod">
+    <a href="/" class="brand" aria-label="Díl na míru – úvod" data-href-cs="/" data-href-en="/en/" data-label-cs="Díl na míru – úvod" data-label-en="Díl na míru – home">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo"/></svg>
       <span>Díl na míru</span>
     </a>
-    <nav class="nav" aria-label="Hlavní menu">
+    <nav class="nav" data-lang-panel="cs" aria-label="Hlavní menu">
       <a href="/3d-tisk-nahradnich-dilu/">Náhradní díly</a>
       <a href="/3d-tisk-pro-firmy/">Pro firmy</a>
       <a href="/3d-modelovani-podle-vzoru/">3D modelování</a>
       <a href="/realizace/">Realizace</a>
       <a href="/#cenik">Ceník</a>
-      <a href="#kontakt" class="btn btn-small">Kontakt</a>
+      <a href="/#kontakt" class="btn btn-small">Kontakt</a>
+    </nav>
+    <nav class="nav" data-lang-panel="en" hidden aria-label="Main menu">
+      <a href="/en/3d-printed-replacement-parts/">Replacement parts</a>
+      <a href="/en/3d-printing-for-businesses/">For business</a>
+      <a href="/en/3d-modelling-from-a-sample/">3D modelling</a>
+      <a href="/en/work/">Work</a>
+      <a href="/en/#cenik">Prices</a>
+      <a href="/en/#kontakt" class="btn btn-small">Contact</a>
+    </nav>
+    <nav class="lang-switch" aria-label="Jazyk / Language">
+      <a href="#cs" hreflang="cs" lang="cs" data-lang="cs" aria-label="Čeština" aria-current="page">CS</a>
+      <a href="#en" hreflang="en" lang="en" data-lang="en" aria-label="English">EN</a>
     </nav>
   </div>
 </header>
 <main>
-  <article class="page">
-    <div class="wrap prose">
-      <h1>Stránka nenalezena</h1>
-      <p class="lead">Tato adresa neexistuje. Zkuste jednu z hlavních stránek, nebo mě kontaktujte přímo.</p>
-      <ul class="related-list">
-        <li><a href="/">Úvod</a></li>
-        <li><a href="/3d-tisk-nahradnich-dilu/">3D tisk náhradních dílů</a></li>
-        <li><a href="/3d-tisk-pro-firmy/">3D tisk pro firmy</a></li>
-        <li><a href="/3d-modelovani-podle-vzoru/">3D modelování podle vzoru</a></li>
-        <li><a href="/realizace/">Realizace</a></li>
-        <li><a href="/#kontakt">Kontakt</a></li>
-      </ul>
-      <div class="hero-cta">
-  <a href="https://wa.me/420720060817?text=Dobr%C3%BD%20den%2C%20pos%C3%ADl%C3%A1m%20fotku%20rozbit%C3%A9ho%20d%C3%ADlu%20k%20posouzen%C3%AD." class="btn" rel="noopener">Poslat fotku přes WhatsApp</a>
-  <a href="tel:+420720060817" class="btn btn-ghost">Zavolat: +420 720 060 817</a>
-  
-</div>
-    </div>
-  </article>
+  <div data-lang-panel="cs">
+    <article class="page">
+      <div class="wrap prose">
+        <h1>Stránka nenalezena</h1>
+        <p class="lead">Tato adresa neexistuje. Zkuste jednu z hlavních stránek, nebo mě kontaktujte přímo.</p>
+        <ul class="related-list">
+          <li><a href="/">Úvod</a></li>
+          <li><a href="/3d-tisk-nahradnich-dilu/">3D tisk náhradních dílů</a></li>
+          <li><a href="/3d-tisk-pro-firmy/">3D tisk pro firmy</a></li>
+          <li><a href="/3d-modelovani-podle-vzoru/">3D modelování podle vzoru</a></li>
+          <li><a href="/realizace/">Realizace</a></li>
+          <li><a href="/#kontakt">Kontakt</a></li>
+        </ul>
+        <div class="hero-cta">
+          <a href="https://wa.me/420720060817?text=Dobr%C3%BD%20den%2C%20pos%C3%ADl%C3%A1m%20fotku%20rozbit%C3%A9ho%20d%C3%ADlu%20k%20posouzen%C3%AD." class="btn" rel="noopener">Poslat fotku přes WhatsApp</a>
+          <a href="tel:+420720060817" class="btn btn-ghost">Zavolat: +420 720 060 817</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div data-lang-panel="en" hidden>
+    <article class="page" lang="en">
+      <div class="wrap prose">
+        <h1>Page not found</h1>
+        <p class="lead">This address does not exist. Try one of the main pages below, or contact me about the part you need. You can write in English or Czech.</p>
+        <ul class="related-list">
+          <li><a href="/en/">Home</a></li>
+          <li><a href="/en/3d-printed-replacement-parts/">3D-printed replacement parts</a></li>
+          <li><a href="/en/3d-printing-for-businesses/">3D printing for businesses</a></li>
+          <li><a href="/en/3d-modelling-from-a-sample/">3D modelling from a sample</a></li>
+          <li><a href="/en/work/">Work</a></li>
+          <li><a href="/en/#kontakt">Contact</a></li>
+        </ul>
+        <div class="hero-cta">
+          <a href="https://wa.me/420720060817?text=Hello%2C%20I%20am%20sending%20a%20photo%20of%20a%20broken%20part%20for%20assessment." class="btn" rel="noopener">Send a photo on WhatsApp</a>
+          <a href="tel:+420720060817" class="btn btn-ghost">Call: +420 720 060 817</a>
+        </div>
+      </div>
+    </article>
+  </div>
 </main>
-
 <footer class="footer">
   <div class="wrap footer-inner">
     <p><strong>Díl na míru</strong> – Jiří Drbálek<br>
@@ -57,7 +91,6 @@
     <p>&copy; 2026 Díl na míru</p>
   </div>
 </footer>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="logo" viewBox="0 0 32 32">
     <rect x="3" y="24" width="26" height="5" rx="1.5" fill="currentColor" opacity=".45"/>
@@ -66,6 +99,6 @@
     <path d="M13 3h6v5l-3 3-3-3z" fill="#f28c28"/>
   </symbol>
 </svg>
-
+<script src="/lang.js"></script>
 </body>
 </html>

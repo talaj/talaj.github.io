@@ -58,13 +58,35 @@ a { color: var(--accent); }
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
-.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+.topbar-inner { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; min-height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 1.2rem; }
 .brand-mark { width: 32px; height: 32px; color: var(--ink); }
-.nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+.nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
+[data-lang-panel][hidden] { display: none !important; }
 .nav a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 500; }
 .nav a:not(.btn):hover,
 .nav a[aria-current="page"] { color: var(--accent); }
+.lang-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  line-height: 1;
+}
+.lang-switch a {
+  padding: .45em .7em;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+.lang-switch a + a { border-left: 1px solid var(--line); }
+.lang-switch a[aria-current="page"] { background: var(--ink); color: #fff; }
+.lang-switch a:hover { color: var(--ink); background: var(--bg-alt); }
+.lang-switch a[aria-current="page"]:hover { color: #fff; background: var(--ink); }
+.lang-switch a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* Hero */
 .hero { background: linear-gradient(180deg, var(--bg-alt), var(--bg)); padding: 64px 0 48px; }
@@ -272,8 +294,10 @@ a { color: var(--accent); }
   .nav a:not(.btn) { font-size: .9rem; }
 }
 @media (max-width: 700px) {
-  .topbar-inner { flex-wrap: wrap; padding-bottom: 10px; }
-  .nav { width: 100%; justify-content: flex-start; gap: 10px 14px; }
+  .topbar-inner { padding-bottom: 10px; }
+  .brand { order: 1; }
+  .lang-switch { order: 2; margin-left: auto; }
+  .nav { order: 3; margin-left: 0; flex-basis: 100%; justify-content: flex-start; gap: 10px 14px; }
   .nav a:not(.btn) { font-size: .88rem; }
 }
 @media (max-width: 560px) {

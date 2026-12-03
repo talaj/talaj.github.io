@@ -1,0 +1,184 @@
+{
+  "origin": "https://www.dilnamiru.cz",
+  "nav": [
+    {
+      "key": "parts",
+      "csHref": "/3d-tisk-nahradnich-dilu/",
+      "enHref": "/en/3d-printed-replacement-parts/",
+      "cs": "Náhradní díly",
+      "en": "Replacement parts"
+    },
+    {
+      "key": "business",
+      "csHref": "/3d-tisk-pro-firmy/",
+      "enHref": "/en/3d-printing-for-businesses/",
+      "cs": "Pro firmy",
+      "en": "For business"
+    },
+    {
+      "key": "modelling",
+      "csHref": "/3d-modelovani-podle-vzoru/",
+      "enHref": "/en/3d-modelling-from-a-sample/",
+      "cs": "3D modelování",
+      "en": "3D modelling"
+    },
+    {
+      "key": "work",
+      "csHref": "/realizace/",
+      "enHref": "/en/work/",
+      "cs": "Realizace",
+      "en": "Work"
+    },
+    {
+      "key": "prices",
+      "hash": "cenik",
+      "cs": "Ceník",
+      "en": "Prices"
+    },
+    {
+      "key": "contact",
+      "hash": "kontakt",
+      "className": "btn btn-small",
+      "cs": "Kontakt",
+      "en": "Contact"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "csFile": "index.html",
+      "enFile": "en/index.html",
+      "csPath": "/",
+      "enPath": "/en/",
+      "changefreq": "weekly",
+      "priority": "1.0"
+    },
+    {
+      "id": "parts",
+      "csFile": "3d-tisk-nahradnich-dilu/index.html",
+      "enFile": "en/3d-printed-replacement-parts/index.html",
+      "csPath": "/3d-tisk-nahradnich-dilu/",
+      "enPath": "/en/3d-printed-replacement-parts/",
+      "navCurrent": "parts",
+      "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "id": "business",
+      "csFile": "3d-tisk-pro-firmy/index.html",
+      "enFile": "en/3d-printing-for-businesses/index.html",
+      "csPath": "/3d-tisk-pro-firmy/",
+      "enPath": "/en/3d-printing-for-businesses/",
+      "navCurrent": "business",
+      "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "id": "modelling",
+      "csFile": "3d-modelovani-podle-vzoru/index.html",
+      "enFile": "en/3d-modelling-from-a-sample/index.html",
+      "csPath": "/3d-modelovani-podle-vzoru/",
+      "enPath": "/en/3d-modelling-from-a-sample/",
+      "navCurrent": "modelling",
+      "changefreq": "monthly",
+      "priority": "0.85"
+    },
+    {
+      "id": "car",
+      "csFile": "3d-tisk-doplnku-skoda/index.html",
+      "enFile": "en/custom-car-accessories/index.html",
+      "csPath": "/3d-tisk-doplnku-skoda/",
+      "enPath": "/en/custom-car-accessories/",
+      "changefreq": "monthly",
+      "priority": "0.85"
+    },
+    {
+      "id": "appliances",
+      "csFile": "nahradni-dily-spotrebice/index.html",
+      "enFile": "en/appliance-spare-parts/index.html",
+      "csPath": "/nahradni-dily-spotrebice/",
+      "enPath": "/en/appliance-spare-parts/",
+      "navCurrent": "parts",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    },
+    {
+      "id": "furniture",
+      "csFile": "opravy-nabytku-3d-tiskem/index.html",
+      "enFile": "en/furniture-repairs/index.html",
+      "csPath": "/opravy-nabytku-3d-tiskem/",
+      "enPath": "/en/furniture-repairs/",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    },
+    {
+      "id": "work",
+      "csFile": "realizace/index.html",
+      "enFile": "en/work/index.html",
+      "csPath": "/realizace/",
+      "enPath": "/en/work/",
+      "navCurrent": "work",
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    {
+      "id": "bin-holder",
+      "csFile": "realizace/drzak-odpadkoveho-kose/index.html",
+      "enFile": "en/work/kitchen-bin-holder/index.html",
+      "csPath": "/realizace/drzak-odpadkoveho-kose/",
+      "enPath": "/en/work/kitchen-bin-holder/",
+      "navCurrent": "work",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    },
+    {
+      "id": "curtain-bracket",
+      "csFile": "realizace/drzak-zaclonove-tyce/index.html",
+      "enFile": "en/work/curtain-rod-bracket/index.html",
+      "csPath": "/realizace/drzak-zaclonove-tyce/",
+      "enPath": "/en/work/curtain-rod-bracket/",
+      "navCurrent": "work",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    },
+    {
+      "id": "bosch-clip",
+      "csFile": "realizace/klip-mycky-bosch/index.html",
+      "enFile": "en/work/bosch-dishwasher-clip/index.html",
+      "csPath": "/realizace/klip-mycky-bosch/",
+      "enPath": "/en/work/bosch-dishwasher-clip/",
+      "navCurrent": "work",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    },
+    {
+      "id": "shifter",
+      "csFile": "realizace/radici-packa-herniho-volantu/index.html",
+      "enFile": "en/work/gaming-wheel-shifter/index.html",
+      "csPath": "/realizace/radici-packa-herniho-volantu/",
+      "enPath": "/en/work/gaming-wheel-shifter/",
+      "navCurrent": "work",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    },
+    {
+      "id": "lamp-shade",
+      "csFile": "realizace/transparentni-stinitko-lampy/index.html",
+      "enFile": "en/work/transparent-lamp-shade/index.html",
+      "csPath": "/realizace/transparentni-stinitko-lampy/",
+      "enPath": "/en/work/transparent-lamp-shade/",
+      "navCurrent": "work",
+      "changefreq": "monthly",
+      "priority": "0.7"
+    }
+  ],
+  "redirects": [
+    {
+      "id": "legacy-hinge-holder",
+      "csFile": "realizace/drzak-pantu-skrinky/index.html",
+      "csPath": "/realizace/drzak-pantu-skrinky/",
+      "target": "/realizace/drzak-odpadkoveho-kose/"
+    }
+  ],
+  "sharedIds": ["cenik", "kontakt"]
+}

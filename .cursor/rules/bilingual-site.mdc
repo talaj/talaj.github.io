@@ -1,0 +1,17 @@
+---
+description: Keep the Czech and English versions of dilnamiru.cz in sync
+alwaysApply: true
+---
+
+The website is bilingual. Czech pages stay at their current URLs and English pages live under `/en/`. Czech is the `x-default` language.
+
+On every content, price, link or page change:
+
+1. Update both language versions of the page, `llms.txt` and `en/llms.txt` when the facts there change.
+2. Keep `i18n/pages.json` as the list of page pairs. A new page needs a Czech file, an English file, sitemap entries and hreflang both ways.
+3. Keep the CS/EN switch in the header and do not rename section ids such as `cenik` and `kontakt`.
+4. Keep prices, phone, email, IČO 88514285, the address and customer promises identical. Do not translate the business name Díl na míru.
+5. Run `python3 scripts/check-i18n.py`. It must pass before the work is done.
+6. If both languages changed, review the wording and then run `python3 scripts/check-i18n.py --accept-copy`. Do not use `--accept-copy` to skip a missing translation; it refuses one-sided edits.
+
+Write English as English. Leave Jiří Drbálek, the street address and the Škoda name in their original spelling.

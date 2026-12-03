@@ -42,5 +42,9 @@ Na https://search.google.com/search-console přidejte doménu a odešlete `sitem
 - Spolupráce se servisy spotřebičů a hodinovými manžely: díly, které neseženou, můžou posílat vám.
 - Nabídka 3D tisku na Printables nebo v komunitách 3D tiskařů.
 
+## 6. Dva jazyky
+
+Web má českou a anglickou verzi. Angličtina je na adresách začínajících `/en/` a v záhlaví každé stránky je přepínač **CS / EN**. Když měníte text, cenu nebo novou stránku, upravte obě verze. Technická kontrola, že se jazyky nerozjedou, je v `AGENTS.md`.
+
 ## Poznámka k živnosti
 Výroba plastových dílů, 3D modelování i jejich montáž patří obvykle pod **volnou živnost** (obory „Výroba, obchod a služby neuvedené v přílohách 1 až 3 živnostenského zákona“, například *Výroba plastových a pryžových výrobků* a *Poskytování technických služeb*). Zásahy do elektrických částí vyžadují zvláštní oprávnění. Při ohlášení živnosti si obory ověřte na živnostenském úřadě.
