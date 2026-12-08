@@ -84,15 +84,6 @@
       "priority": "0.85"
     },
     {
-      "id": "car",
-      "csFile": "3d-tisk-doplnku-skoda/index.html",
-      "enFile": "en/custom-car-accessories/index.html",
-      "csPath": "/3d-tisk-doplnku-skoda/",
-      "enPath": "/en/custom-car-accessories/",
-      "changefreq": "monthly",
-      "priority": "0.85"
-    },
-    {
       "id": "appliances",
       "csFile": "nahradni-dily-spotrebice/index.html",
       "enFile": "en/appliance-spare-parts/index.html",

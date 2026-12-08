@@ -10,9 +10,6 @@ Hours: around the clock · visits in Prague and within 50 km
 
 ## Services
 
-- Custom design and printing of original accessories for every car brand; third-party models only when commercial use is allowed
-- Advice on preparing official Škoda models for your own non-commercial printing; no sale of those prints and no paid modifications
-
 - Measuring and 3D modelling of a replacement part, including a broken or incomplete one
 - 3D printing in PETG, ASA and TPU, including translucent and transparent materials
 - On-site fitting, at home or at a business
@@ -55,7 +52,6 @@ Hours: around the clock · visits in Prague and within 50 km
 - [Furniture repairs with 3D printing](https://www.dilnamiru.cz/en/furniture-repairs/)
 - [Prices](https://www.dilnamiru.cz/en/#cenik)
 - [Contact](https://www.dilnamiru.cz/en/#kontakt)
-- [Custom car accessories and Škoda models for non-commercial printing](https://www.dilnamiru.cz/en/custom-car-accessories/)
 - [Kitchen-bin holder](https://www.dilnamiru.cz/en/work/kitchen-bin-holder/)
 - [Gaming-wheel shift paddle](https://www.dilnamiru.cz/en/work/gaming-wheel-shifter/)
 - [Transparent lamp shade](https://www.dilnamiru.cz/en/work/transparent-lamp-shade/)
